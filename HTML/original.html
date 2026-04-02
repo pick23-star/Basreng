@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Basreng Pedas</title>
+  <link rel="stylesheet" href="../CSS/original.css">
+</head>
+<body>
+
+<div class="container">
+  <img src="../IMAGE/basrengori.jpg" alt="Basreng Original">
+
+  <h1>Basreng Original</h1>
+  <p class="desc">Rasa original, gurihnya bikin nagih 😋</p>
+
+  <label for="kemasan">Pilih Kemasan</label>
+  <select id="kemasan" onchange="updateHargaOriginal()">
+    <option value="">-- Pilih --</option>
+    <option value="5000">Plastik Klip - Rp 5.000</option>
+    <option value="10000">Tepak Kecil - Rp 10.000</option>
+    <option value="20000">Tepak Sedang - Rp 20.000</option>
+    <option value="30000">Tepak Besar - Rp 30.000</option>
+  </select>
+
+  <p class="harga">Harga: <span id="harga">Rp 0</span></p>
+
+  <button onclick="pesanWAOriginal()">Pesan via WhatsApp</button>
+
+  <a href="varian.html" class="back">Kembali</a>
+</div>
+
+<script src="../JAVA SCRIPT/original.js"></script>
+
+</body>
+</html>

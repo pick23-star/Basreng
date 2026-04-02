@@ -1,0 +1,100 @@
+body {
+  margin: 0px;
+  font-family: Poppins, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #ff6f00;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-family: 'Poppins', cursive;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar ul li a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  height: 100vh;
+  background: url("../IMAGE/logo basreng.png") center/cover no-repeat
+}
+
+.overlay {
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.overlay a {
+  margin-top: 10px;
+  padding: 15px 30px;
+  background: #ff6f00;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 100px;
+}
+  .overlay p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1.5;
+}
+.overlay p {
+    margin: 0;
+}
+
+.overlay p + p {
+    margin-top: 200px;
+}
+
+body {
+  opacity: 0;
+  animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+

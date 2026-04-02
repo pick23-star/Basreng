@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Basreng Balado</title>
+  <link rel="stylesheet" href="../CSS/balado.css">
+</head>
+<body>
+
+<div class="container">
+  <img src="../IMAGE/basrengbalado.jpg" alt="Basreng Balado">
+
+  <h1>Basreng Balado</h1>
+  <p class="desc">Balado pedas manis, sekali coba langsung jatuh cinta 🔥</p>
+
+  <label for="kemasan">Pilih Kemasan</label>
+  <select id="kemasan" onchange="updateHargaBalado()">
+    <option value="">-- Pilih --</option>
+    <option value="5000">Plastik Klip - Rp 5.000</option>
+    <option value="10000">Tepak Kecil - Rp 10.000</option>
+    <option value="20000">Tepak Sedang - Rp 20.000</option>
+    <option value="30000">Tepak Besar - Rp 30.000</option>
+  </select>
+
+  <p class="harga">Harga: <span id="harga">Rp 0</span></p>
+
+  <button onclick="pesanWABalado()">Pesan via WhatsApp</button>
+
+  <a href="varian.html" class="back">Kembali</a>
+</div>
+
+<script src="../JAVA SCRIPT/balado.js"></script>
+
+</body>
+</html>

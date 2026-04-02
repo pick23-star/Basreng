@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Basreng Pedas Asin</title>
+  <link rel="stylesheet" href="../CSS/pedasasin.css">
+</head>
+<body>
+
+<div class="container">
+  <img src="../IMAGE/basreng pedasasin.jpg" alt="Basreng Pedas Asin">
+
+  <h1>Basreng Pedas Asin</h1>
+  <p class="desc">Perpaduan asin dan pedas yang bikin ketagihan!🔥</p>
+
+  <label for="kemasan">Pilih Kemasan</label>
+  <select id="kemasan" onchange="updateHargaPedasAsin()">
+    <option value="">-- Pilih --</option>
+    <option value="5000">Plastik Klip - Rp 5.000</option>
+    <option value="10000">Tepak Kecil - Rp 10.000</option>
+    <option value="20000">Tepak Sedang - Rp 20.000</option>
+    <option value="30000">Tepak Besar - Rp 30.000</option>
+  </select>
+
+  <p class="harga">Harga: <span id="harga">Rp 0</span></p>
+
+  <button onclick="pesanWAPedasAsin()">Pesan via WhatsApp</button>
+
+  <a href="#" class="back" onclick="fadeOutAndGo('varian.html')">Kembali</a>
+</div>
+
+<script src="../JAVA SCRIPT/pedasasin.js"></script>
+
+</body>
+</html>
